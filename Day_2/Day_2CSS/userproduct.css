@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+.logo{
+ color: blue;
+ font-weight: bold;
+ font-size: x-large;
+}
+.logo:hover{
+    color: blueviolet;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: white;
+}
+nav a {
+  margin: 0 50px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-weight: 400px;
+}
+nav a:hover{
+ color: chocolate;
+}
+
+.auth-buttons button {
+  margin-left: 100px;
+  width: 100px;
+  height: 40px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+.auth-buttons button:hover{
+  color: black;
+  background-color: rgb(141, 130, 170);
+}
+
+.login {
+  background: #1e3cff;
+  color: #fff;
+  font-weight: bold;
+  font-size: larger;
+  
+}

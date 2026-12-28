@@ -1,0 +1,72 @@
+
+.login-lable label{
+  color: black;
+  font-size: large;
+  padding-top: 20px;
+}
+.login-lable input{
+  width: 400px;
+  height: 50px;
+  font-size: larger;
+  border-radius: 30px;
+  text-align: center;
+  margin-left: 100px;
+  justify-content: center;
+  border: solid 2px blue;
+  
+} 
+.buttons{
+  color: aliceblue;
+  background-color: blue;
+  width: 400px;
+  margin-left: 100px;
+  font-size: x-large;
+  border-radius: 30px;
+  height: 60px;
+}
+.buttons:hover{
+  color: black;
+ background-color: #1e3cff;
+}
+
+textarea{
+  height: 100px;
+  width: 600px;
+  border-radius: 10px;
+  border: solid 2px blue;
+  font-size: large;
+} 
+.login{
+    color: blue;
+    padding: 30px;
+    display: flex;
+    margin-left: 20px;
+  
+}
+.login-frame{
+  background-color: #fff;
+  border-radius: 10px;
+  width: 600px;
+  height: 540px;
+  margin-bottom: 20px;
+  margin-left: 45%;
+  padding: 30px;
+  justify-content: center;
+   box-shadow: 0 0px 10px rgba(0, 2, 5,80);
+}
+.login-title{
+  color: blue;
+  text-align: center;
+  padding: 10px;
+}
+.login-forgot h4{
+    margin-left: 65%;
+}
+.login-account h3{
+    color: black;
+    text-align: center;
+    padding: 50px;
+}
+.bg{
+  background-color: blue;
+}
