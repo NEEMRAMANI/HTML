@@ -330,11 +330,35 @@ console.log("Original String:", str);
 console.log("Reverse String:", reverse1);
 
 
-// 5. Number between 1 and 100
+//4 palindrom 
 
-let randomNumber = Math.floor(Math.random() * 100) + 1;
 
-console.log("Random Number:", randomNumber);
+function palindrome(word) {
+
+    let reverse = word.split("").reverse().join("");
+
+    if (word == reverse) {
+        return "Palindrome";
+    }
+    else {
+        return "Not Palindrome";
+    }
+}
+
+console.log(palindrome("Ronak"));
+console.log(palindrome("Neem"));
+
+//5. random number
+
+
+function randomNumber() {
+
+let num = Math.floor(Math.random() * 100) + 1;
+
+    return num;
+}
+
+console.log("Random Number = " + randomNumber());
 
 
 // 6. Display Current Date and Time
