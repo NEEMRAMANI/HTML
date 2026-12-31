@@ -1,0 +1,58 @@
+<!-- ## 10. Events
+
+### Learn
+
+-   `addEventListener()`
+-   Click, input, change, submit, and key events
+-   Event object
+-   `preventDefault()`
+-   Event bubbling
+-   Event delegation
+
+### Read
+
+-   [W3Schools: JavaScript
+    Events](https://www.w3schools.com/js/js_events.asp)
+-   [GeeksforGeeks: JavaScript
+    Events](https://www.geeksforgeeks.org/javascript/javascript-events/)
+
+### Tasks
+
+-   [ ] Create a button click counter.
+-   [ ] Show the text entered by a user while typing.
+-   [ ] Handle a form submit without reloading the page.
+-   [ ] Prevent submission when required fields are empty.
+-   [ ] Use event delegation to handle clicks on a list.
+-   [ ] Create a keyboard event that responds when Enter is pressed.
+ -->
+
+ <!-- Create a Button Click Counter -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Click Counter</title>
+</head>
+<body>
+
+    <h2>Button Click Counter</h2>
+
+    <h3 id="count">0</h3>
+
+    <button id="btn">Click Me</button>
+
+    <script>
+        let count = 0;
+
+        document.getElementById("btn").addEventListener("click", function() {
+
+            count++;
+
+            document.getElementById("count").innerHTML= count;
+
+        });
+    </script>
+
+</body>
+</html>

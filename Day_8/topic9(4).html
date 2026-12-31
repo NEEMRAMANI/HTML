@@ -1,0 +1,40 @@
+<!-- Add a new list item from an input field. -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add  a new List Item</title>
+</head>
+<body>
+
+    <h2>My List</h2>
+
+    <input type="text" id="item" placeholder="Enter Item"><br><br>
+
+    <button onclick="addItem()">Add</button>
+
+    <ul id="list"></ul>
+
+    <script>
+        function addItem() {
+
+            let item = document.getElementById("item").value;
+
+            if (item == "") {
+                alert("Please Enter Item");
+                return;
+            }
+
+            let li = document.createElement("li");
+
+            li.textContent = item;
+
+            document.getElementById("list").appendChild(li);
+
+            document.getElementById("item").value = "";
+        }
+    </script>
+
+</body>
+</html>

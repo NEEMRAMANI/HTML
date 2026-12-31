@@ -1,0 +1,29 @@
+<!-- Create a keyboard event that responds when Enter is pressed. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Keyboard Event</title>
+</head>
+<body>
+
+    <h2>Press Enter Key</h2>
+
+    <input type="text" id="input" placeholder="Type Something">
+
+    <h3 id="result"></h3>
+
+    <script>
+        document.getElementById("input").addEventListener("keydown", function(event) {
+
+            if (event.key == "Enter") {
+
+                document.getElementById("result").textContent ="You Pressed Enter!";
+
+            }
+
+        });
+    </script>
+
+</body>
+</html>

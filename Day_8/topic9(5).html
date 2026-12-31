@@ -1,0 +1,36 @@
+<!-- Remove List Item When Delete Button Is Clicked -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete List Item</title>
+</head>
+<body>
+
+    <h2>My Fruits List</h2>
+
+    <ul id="list">
+
+        <li>Apple
+            <button onclick="deleteItem(this)">Delete</button>
+        </li>
+
+        <li>Mango
+            <button onclick="deleteItem(this)">Delete</button>
+        </li>
+
+        <li>Banana
+            <button onclick="deleteItem(this)">Delete</button>
+        </li>
+
+    </ul>
+
+    <script>
+        function deleteItem(btn) {
+            btn.parentElement.remove();
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!--Show and Hide a Paragraph -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show Hide</title>
+</head>
+<body>
+
+    <p id="p" style="color: blue; font-weight: bold;">JavaScript is a programming language.</p>
+
+    <button onclick="hide_p()">Hide</button>
+    <button onclick="show_p()">Show</button>
+
+    <script>
+        function hide_p() {
+            document.getElementById("p").style.display = "none";
+        }
+
+        function show_p() {
+            document.getElementById("p").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>

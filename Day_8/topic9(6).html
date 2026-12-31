@@ -1,0 +1,27 @@
+<!-- Display Live Character Count for Textarea -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Character Count</title>
+</head>
+<body>
+
+    <h2>Character Counter</h2>
+
+    <textarea id="text" oninput="countChar()"placeholder="Enter your message"></textarea>
+
+    <h3 id="result">Characters: 0</h3>
+
+    <script>
+        function countChar() {
+
+            let text = document.getElementById("text").value;
+
+            document.getElementById("result").textContent ="Characters: " + text.length;
+        }
+    </script>
+
+</body>
+</html>

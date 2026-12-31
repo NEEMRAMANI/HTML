@@ -1,0 +1,60 @@
+<!-- ## 9. DOM Manipulation
+
+The DOM (Document Object Model) lets JavaScript read and update HTML
+elements.
+
+### Learn
+
+-   `document.getElementById()`
+-   `querySelector()` and `querySelectorAll()`
+-   `textContent` and `innerHTML`
+-   `value`
+-   `style`
+-   `classList.add()`, `remove()`, and `toggle()`
+-   Creating and removing elements
+-   Reading form values
+-   Basic form validation
+
+### Read
+
+-   [W3Schools: JavaScript HTML
+    DOM](https://www.w3schools.com/js/js_htmldom.asp)
+-   [W3Schools: DOM
+    Methods](https://www.w3schools.com/js/js_htmldom_methods.asp)
+-   [GeeksforGeeks: JavaScript
+    DOM](https://www.geeksforgeeks.org/javascript/javascript-dom/)
+
+### Tasks
+
+-   [ ] Change a heading when a button is clicked.
+-   [ ] Change the background color of a page.
+-   [ ] Show and hide a paragraph.
+-   [ ] Add a new list item from an input field.
+-   [ ] Remove a list item when its delete button is clicked.
+-   [ ] Display a live character count for a textarea.
+-   [ ] Validate a form and show error messages beside invalid fields.
+
+**Practice challenge:** Build a task list (to-do list) that can add,
+complete, and delete tasks.
+ -->
+
+ <!-- Change a heading when a button is clicked. -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Heading</title>
+</head>
+<body>
+
+    <h1 id="heading">2026</h1>
+
+    <button onclick="changeHeading()">Happy New Year</button>
+
+    <script>
+        function changeHeading() {
+            document.getElementById("heading").textContent ="Welcome to 2027";
+        }
+    </script>
+
+</body>
+</html>

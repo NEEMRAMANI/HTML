@@ -1,0 +1,28 @@
+<!-- Show the text entered by a user while typing. -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Text</title>
+</head>
+<body>
+
+    <h2>Enter Your Name</h2>
+
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <h3 id="result">Your Name:</h3>
+
+    <script>
+        document.getElementById("name").addEventListener("input", function() {
+
+            let name = this.value;
+
+            document.getElementById("result").textContent ="Your Name: " + name;
+
+        });
+    </script>
+
+</body>
+</html>
