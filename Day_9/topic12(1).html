@@ -1,0 +1,74 @@
+<!-- <--//## 12. Asynchronous JavaScript
+
+### Learn
+
+-   Synchronous vs asynchronous code
+-   `setTimeout()` and `setInterval()`
+-   Promises
+-   `.then()` and `.catch()`
+-   `async` and `await`
+-   `try...catch`
+-   Fetch API
+-   HTTP basics: GET, POST, status codes
+-   Loading and error states
+
+### Read
+
+-   [W3Schools: JavaScript
+    Asynchronous](https://www.w3schools.com/js/js_asynchronous.asp)
+-   [W3Schools: JavaScript Fetch
+    API](https://www.w3schools.com/js/js_api_fetch.asp)
+-   [GeeksforGeeks: JavaScript
+    Promises](https://www.geeksforgeeks.org/javascript/javascript-promises/)
+-   [GeeksforGeeks: Fetch
+    API](https://www.geeksforgeeks.org/javascript/javascript-fetch-method/)
+
+### Tasks
+
+-   [ ] Display a message after a 2-second delay using `setTimeout()`.
+-   [ ] Create a Promise that resolves after a delay.
+-   [ ] Handle both success and failure of a Promise.
+-   [ ] Rewrite Promise code using `async` and `await`.
+-   [ ] Fetch data from `https://jsonplaceholder.typicode.com/users`.
+-   [ ] Display the users' names on the page.
+-   [ ] Show a loading message while data is being fetched.
+-   [ ] Show a useful error message if the request fails.
+
+**Practice challenge:** Build a user directory that fetches and displays
+users from the sample API.
+
+
+1.Display a message after a 2-second delay using `setTimeout()`. -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SetTimeout</title>
+</head>
+<body>
+
+    <h2>SetTimeout Example</h2>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function showMessage() {
+
+            document.getElementById("result").innerHTML = "Please Wait...";
+
+            setTimeout(function() {
+
+                document.getElementById("result").innerHTML ="Hello! 2 Seconds Completed.";
+
+            }, 2000);
+
+        }
+
+    </script>
+
+</body>
+</html>

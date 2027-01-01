@@ -1,0 +1,35 @@
+<!-- // 6. Create a class named Product with a constructor and a method -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Class</title>
+</head>
+<body>
+
+    <h2>Product Details</h2>
+
+    <p id="result"></p>
+
+    <script>
+        class Product {
+
+            constructor(name, price) {
+                this.name = name;
+                this.price = price;
+            }
+
+            display() {
+                return "Product Name: " + this.name +
+                       "<br>Product Price: ₹" + this.price;
+            }
+        }
+
+        let p1 = new Product("Laptop", 45000);
+
+        document.getElementById("result").innerHTML =
+            p1.display();
+    </script>
+
+</body>
+</html>

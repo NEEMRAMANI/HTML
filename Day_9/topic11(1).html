@@ -1,0 +1,72 @@
+<!-- 
+## 11. JSON and Browser Storage
+
+### Learn
+
+-   What JSON is
+-   `JSON.stringify()` and `JSON.parse()`
+-   JSON arrays and objects
+-   `localStorage`
+-   `sessionStorage`
+-   Saving and loading application data
+-   Handling invalid or missing stored data
+
+### Read
+
+-   [W3Schools: JavaScript
+    JSON](https://www.w3schools.com/js/js_json.asp)
+-   [W3Schools: JavaScript Web
+    Storage](https://www.w3schools.com/js/js_api_web_storage.asp)
+-   [GeeksforGeeks: JavaScript
+    JSON](https://www.geeksforgeeks.org/javascript/javascript-json/)
+
+### Tasks
+
+-   [ ] Convert a JavaScript object into a JSON string.
+-   [ ] Parse a JSON string back into an object.
+-   [ ] Save a user's name in `localStorage`.
+-   [ ] Read the saved name when the page loads.
+-   [ ] Save to-do list items in `localStorage`.
+-   [ ] Add a clear-storage button.
+-   [ ] Handle the case where no saved data exists.
+
+**Practice challenge:** Upgrade your to-do list so tasks remain after
+refreshing the browser.
+ -->
+
+ <!-- 1.Convert a JavaScript object into a JSON string. -->
+
+ 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Object to JSON</title>
+</head>
+<body>
+
+    <h2>Object into JSON String</h2>
+
+    <button onclick="convert()">JSON</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function convert() {
+
+            let student = {
+                name: "Neem",
+                age: 20,
+                course: "Computer Engineering"
+            };
+
+            let data = JSON.stringify(student);
+
+            document.getElementById("result").innerHTML = data;
+
+        }
+
+    </script>
+
+</body>
+</html>

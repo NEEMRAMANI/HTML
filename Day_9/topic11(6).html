@@ -1,0 +1,41 @@
+<!-- Add a Clear-Storage Button -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clear Storage</title>
+</head>
+<body>
+
+    <h2>Clear Browser Storage</h2>
+
+    <button onclick="saveData()">Save Data</button>
+
+    <button onclick="clearData()">Clear Storage</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function saveData() {
+
+            localStorage.setItem("username", "Neem");
+
+            document.getElementById("result").innerHTML =
+            "Data Saved";
+
+        }
+
+        function clearData() {
+
+            localStorage.clear();
+
+            document.getElementById("result").innerHTML =
+            "All Storage Cleared";
+
+        }
+
+    </script>
+
+</body>
+</html>

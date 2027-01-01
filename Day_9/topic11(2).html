@@ -1,0 +1,30 @@
+<!-- . Parse JSON String Back into Object -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JSON to Object</title>
+</head>
+<body>
+
+    <h2>Convert JSON into Object</h2>
+
+    <button onclick="click()">Parse JSON</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function click() {
+
+            let data = '{"name":"Neem","age":20}';
+
+            let student = JSON.parse(data);
+
+            document.getElementById("result").innerHTML = "Name: " + student.name + "<br>" +"Age: " + student.age;
+
+        }
+    </script>
+</body>
+</html>

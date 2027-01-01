@@ -1,0 +1,36 @@
+<!-- Use destructuring with an object and an array. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Destructuring</title>
+</head>
+<body>
+
+    <h2>Object Destructuring</h2>
+    <p id="objectResult"></p>
+
+    <h2>Array Destructuring</h2>
+    <p id="arrayResult"></p>
+
+    <script>
+        let student = {
+            name: "Neem",
+            age: 20,
+            course: "Computer Engineering"
+        };
+
+        let {name, age, course} = student;
+
+        document.getElementById("objectResult").innerHTML =
+            `Name: ${name}<br>Age: ${age}<br>Course: ${course}`;
+
+        let numbers = [10, 20, 30];
+
+        let [a, b, c] = numbers;
+
+        document.getElementById("arrayResult").innerHTML = `A = ${a}<br>B = ${b}<br>C = ${c}`;
+    </script>
+
+</body>
+</html>

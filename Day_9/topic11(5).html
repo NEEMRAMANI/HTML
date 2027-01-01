@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To Do List</title>
+</head>
+<body>
+
+    <h2>To Do List</h2>
+
+    <input type="text" id="task" placeholder="Enter Task">
+
+    <button onclick="addTask()">Add Task</button>
+
+    <ul id="result"></ul>
+
+    <script>
+
+        let tasks = [];
+
+        function addTask() {
+
+            let task = document.getElementById("task").value;
+
+            if (task.trim() === "") {
+                alert("Enter Task");
+                return;
+            }
+
+            tasks.push(task);
+
+            localStorage.setItem("tasks", JSON.stringify(tasks));
+
+            document.getElementById("task").value = "";
+
+            displayTask();
+
+        }
+
+        function displayTask() {
+
+            let output = "";
+
+            tasks.forEach(function(task) {
+
+                output += "<li>" + task + "</li>";
+
+            });
+
+            document.getElementById("result").innerHTML = output;
+
+        }
+
+        window.onload = function() {
+
+            let data = localStorage.getItem("tasks");
+
+            if (data !== null) {
+                tasks = JSON.parse(data);
+            }
+
+            displayTask();
+
+        };
+
+    </script>
+
+</body>
+</html>

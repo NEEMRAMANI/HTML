@@ -1,0 +1,41 @@
+ <!-- Handle the case where no saved data exists. -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Check Saved Data</title>
+</head>
+<body>
+
+    <h2>Check Local Storage</h2>
+
+    <button onclick="checkData()">Check Data</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function checkData() {
+
+            let name = localStorage.getItem("username");
+
+            if (name !== null) {
+
+                document.getElementById("result").innerHTML =
+                "Saved Name: " + name;
+
+            }
+            else {
+
+                document.getElementById("result").innerHTML =
+                "No Saved Data Found";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

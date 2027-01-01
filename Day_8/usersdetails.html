@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 
@@ -7,7 +8,7 @@
 
 <body>
 
-    <h2>User Information</h2>
+    <h2>User</h2>
 
     <input type="text" id="username" placeholder="Enter Name">
 
@@ -17,48 +18,55 @@
 
     <h3>Select User</h3>
 
-    <button onclick="show(0)">Ronak</button>
-    <button onclick="show(1)">Neem</button>
-    <button onclick="show(2)">Jay</button>
+    <div id="userButtons"></div>
 
     <h3 id="details"></h3>
+
     <script>
+
         let users = [
-           {name:"Ronak", number:9537840962, en_number:"24sdsce01037", age:20},
-           {name:"Neem", number:7383891170, en_number:"24sdsce01038", age:21},
-           {name:"Jay", number:9876543210, en_number:"24sdsce010399", age:22}
-];
+            {name:"Ronak", number:9537840962, en_number:"24sdsce01037", age:20},
+            {name:"Neem", number:7383891170, en_number:"24sdsce01038", age:21},
+            {name:"Jay", number:9876543210, en_number:"24sdsce010399", age:22}
+        ];
 
-let selectedUser;
+        let selectedUser;
 
-username.oninput = function() {
+        username.oninput = function() {
 
-    selectedUser = null;
+            selectedUser = null;
+            details.innerHTML = "";
+            userButtons.innerHTML = "";
 
-    for(let i = 0; i < users.length; i++) {
-        if(users[i].name.toLowerCase() == username.value.toLowerCase()) {
-            selectedUser = users[i];
-            break;
+            for(let i = 0; i < users.length; i++) {
+
+                if(users[i].name.toLowerCase() == username.value.toLowerCase()) {
+
+                    selectedUser = users[i];
+                    break;
+                }
+            }
+
+            result.innerHTML = selectedUser ? "True" : "False";
+
+            if(selectedUser) {
+
+                userButtons.innerHTML = `<button onclick="show()"> ${selectedUser.name} </button>`;
+
+            }
+        };
+
+        function show() {
+
+            details.innerHTML =
+                "Name: " + selectedUser.name + "<br>" +
+                "Number: " + selectedUser.number + "<br>" +
+                "EN Number: " + selectedUser.en_number + "<br>" +
+                "Age: " + selectedUser.age;
+
         }
-    }
 
-    result.innerHTML = selectedUser ? "True" : "False";
-};
-
-function getDetails() {
-    details.innerHTML =
-        "Name: " + selectedUser.name + "<br>" +
-        "Number: " + selectedUser.number + "<br>" +
-        "EN Number: " + selectedUser.en_number + "<br>" +
-        "Age: " + selectedUser.age;
-}
-
-function show(i) {
-    selectedUser = users[i];
-    getDetails();
-}
     </script>
 
 </body>
-
 </html>

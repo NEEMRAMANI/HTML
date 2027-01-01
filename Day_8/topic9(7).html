@@ -48,25 +48,21 @@
             document.getElementById("passwordError").textContent = "";
 
             if (name.trim() == "") {
-                document.getElementById("nameError").textContent =
-                "Name is required";
+                document.getElementById("nameError").textContent ="Name is required";
                 valid = false;
             }
 
             if (email.trim() == "") {
-                document.getElementById("emailError").textContent =
-                "Email is required";
+                document.getElementById("emailError").textContent ="Email is required";
                 valid = false;
             }
             else if (!email.includes("@") || !email.includes(".")) {
-                document.getElementById("emailError").textContent =
-                "Enter valid email";
+                document.getElementById("emailError").textContent ="Enter valid email";
                 valid = false;
             }
 
             if (password.length < 6) {
-                document.getElementById("passwordError").textContent =
-                "Password must be 6 characters";
+                document.getElementById("passwordError").textContent ="Password must be 6 characters";
                 valid = false;
             }
 

@@ -1,0 +1,26 @@
+<!-- Merge two arrays using spread syntax. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spread Syntax</title>
+</head>
+<body>
+
+    <h2>Merge Two Arrays</h2>
+
+    <p id="result"></p>
+
+    <script>
+        let arr1 = [10, 20, 30];
+
+        let arr2 = [40, 50, 60];
+
+        let result = [...arr1, ...arr2];
+
+        document.getElementById("result").innerHTML =
+            "Merged Array: " + result;
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+ <!-- Write a function using rest parameters. -->
+  <!DOCTYPE html>
+<html>
+<head>
+    <title>Rest Parameters</title>
+</head>
+<body>
+
+    <h2>Rest Parameters</h2>
+
+    <p id="result"></p>
+
+    <script>
+        function add(...numbers) {
+
+            let sum = 0;
+
+            for (let n of numbers) {
+                sum = sum + n;
+            }
+
+            return sum;
+        }
+
+        let answer = add(10, 20, 30, 40, 50);
+
+        document.getElementById("result").innerHTML =
+            "Total = " + answer;
+    </script>
+
+</body>
+</html>

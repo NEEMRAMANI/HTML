@@ -1,0 +1,70 @@
+<!-- 
+## 13. Modern JavaScript (ES6+)
+
+### Learn
+
+-   `let` and `const`
+-   Arrow functions
+-   Template literals
+-   Destructuring
+-   Spread and rest operators
+-   Default parameters
+-   Modules: `export` and `import`
+-   Optional chaining
+-   Nullish coalescing
+-   Sets and Maps
+-   Basic classes and inheritance
+
+### Read
+
+-   [W3Schools: JavaScript ES6](https://www.w3schools.com/js/js_es6.asp)
+-   [GeeksforGeeks: JavaScript
+    ES6](https://www.geeksforgeeks.org/javascript/es6/)
+
+### Tasks
+
+-   [ ] Convert older string concatenation to template literals.
+-   [ ] Use destructuring with an object and an array.
+-   [ ] Merge two arrays using spread syntax.
+-   [ ] Write a function using rest parameters.
+-   [ ] Split code into two JavaScript modules.
+-   [ ] Use optional chaining to safely access nested data.
+-   [ ] Create a class named `Product` with a constructor and a method. -->
+
+
+<!-- Convert Older String Concatenation to Template Literals -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Template Literals</title>
+</head>
+<body>
+
+    <h2>Template Literals Example</h2>
+
+    <button onclick="showData()">Show Details</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function showData() {
+
+            let name = "Neem";
+            let course = "Computer Engineering";
+            let age = 20;
+
+            let data = `Name: ${name}<br>
+                        Course: ${course}<br>
+                        Age: ${age}`;
+
+            document.getElementById("result").innerHTML = data;
+
+        }
+
+    </script>
+
+</body>
+</html>

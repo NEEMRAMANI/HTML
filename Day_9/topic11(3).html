@@ -1,0 +1,54 @@
+<!-- Save User's Name in localStorage -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Save Name</title>
+</head>
+<body>
+
+    <h2>Save User Name</h2>
+
+    <input type="text" id="username" placeholder="Enter Name">
+
+    <button onclick="save()">Save Name</button>
+
+    <h3 id="result" style="color: green;"></h3>
+    <h3 id="result1" style="color: blue;"></h3>
+
+    <script>
+
+        function save() {
+
+            let name = document.getElementById("username").value;
+
+            localStorage.setItem("username", name);
+
+            document.getElementById("result").innerHTML ="Name Saved Successfully";
+
+        }
+
+        
+        window.onload = function() {
+
+            let name = localStorage.getItem("username");
+
+            if (name !== null) {
+
+                document.getElementById("result1").innerHTML ="Welcome " + name;
+
+            }
+            else {
+
+                document.getElementById("result1").innerHTML ="No Name Found";
+
+            }
+
+        };
+
+
+    </script>
+
+</body>
+</html>

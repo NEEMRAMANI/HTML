@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toggle Button</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        button {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 20px;
+            background: gray;
+            color: white;
+            cursor: pointer;
+        }
+
+        .on {
+            background: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Light Control</h2>
+
+    <h3 id="status">Light OFF</h3>
+
+    <button id="toggle" onclick="changeLight()">OFF</button>
+
+    <script>
+
+        let light = false;
+
+        function changeLight() {
+
+            light = !light;
+
+            let btn = document.getElementById("toggle");
+            let status = document.getElementById("status");
+
+            if (light == true) {
+
+                btn.innerHTML = "ON";
+                btn.classList.add("on");
+
+                status.innerHTML = "Light is ON";
+
+            } else {
+
+                btn.innerHTML = "OFF";
+                btn.classList.remove("on");
+
+                status.innerHTML = "Light is OFF";
+
+            }
+        }
+
+    </script>
+
+</body>
+</html>
